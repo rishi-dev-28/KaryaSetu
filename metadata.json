@@ -1,0 +1,6 @@
+{
+  "name": "KaryaSetu",
+  "description": "A calm, human-centred productivity and team task management workspace for individuals, students, clubs, and project teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
